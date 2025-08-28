@@ -1,0 +1,8 @@
+import requests
+
+url = "http://127.0.0.1:8000/analyze"
+files = {"file": open("data/TSLA-Q2-2025-Update.pdf", "rb")}
+r = requests.post(url, files=files)
+
+print("Status:", r.status_code)
+print("Response:", r.json())
